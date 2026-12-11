@@ -76,6 +76,11 @@ Y88888o.       8 ,8 8888       `8b `8.`8888.  ,8'
 	'akinsho/toggleterm.nvim',
 	opts = {},
 	event = "VeryLazy",
+	keys = {
+	    {"<leader>gg", "<cmd>TermExec direction=float cmd=\"lazygit\"<cr>", desc = "ToggleTerm lazygit"},
+	    {"<leader>tv", "<cmd>ToggleTerm direction=vertical<cr>", desc = "ToggleTerm vertical"},
+	    {"<leader>th", "<cmd>ToggleTerm direction=horizontal<cr>", desc = "ToggleTerm horizontal"},
+	}
     }
 
 	--    {
