@@ -1,3 +1,5 @@
 font-family = "IosevkaTermSlab NFP"
 font-size = 14
 theme = Catppuccin Mocha
+
+custom-shader = ~/.config/ghostty/shaders/cursor_warp.glsl
