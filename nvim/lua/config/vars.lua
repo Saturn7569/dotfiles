@@ -4,5 +4,6 @@ return {
 	"rust_analyzer",
 	"zls",
 	"clangd",
+	-- "nixd", -- Idk if this is supposed to be enabled
     }
 }

@@ -19,6 +19,21 @@ require('config.lazy')
 -- LSP
 local vars = require('config.vars')
 
+vim.lsp.config['nixd'] = {
+    cmd = { 'nixd' },
+    cmd_env = vim.uv.getuid() == 0 and { NIX_REMOTE = 'daemon' } or nil,
+    filetypes = { 'nix' },
+    root_markers = { 'flake.nix', 'default.nix', '.git' },
+    capabilities = caps,
+    settings = {
+        nixd = {
+            formatting = {
+                command = { "alejandra" }
+            }
+        }
+    }
+}
+
 vim.lsp.enable(vars.ensure_lsps)
 
 vim.api.nvim_create_autocmd("LspAttach", {
